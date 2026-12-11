@@ -1,0 +1,25 @@
+diff --git a/compiler/src/Elm/Package.hs b/compiler/src/Elm/Package.hs
+index b21c5ae4..55c4b22f 100644
+--- a/compiler/src/Elm/Package.hs
++++ b/compiler/src/Elm/Package.hs
+@@ -83,7 +83,7 @@ data Canonical =
+
+ isKernel :: Name -> Bool
+ isKernel (Name author _) =
+-  author == elm || author == elm_explorations
++  author == elm || author == elm_explorations || author == dwayne
+
+
+ toChars :: Name -> String
+@@ -193,6 +193,12 @@ elm_explorations =
+   Utf8.fromChars "elm-explorations"
+
+
++{-# NOINLINE dwayne #-}
++dwayne :: Author
++dwayne =
++  Utf8.fromChars "dwayne"
++
++
+
+ -- PACKAGE SUGGESTIONS
