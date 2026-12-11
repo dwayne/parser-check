@@ -37,6 +37,22 @@
         "type": "github"
       }
     },
+    "nix-utils-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1793118961,
+        "narHash": "sha256-gBrCb9wUF+TkjEBW5mQ/ft9kyH7lyJu2Yi+62A/MzF4=",
+        "owner": "dwayne",
+        "repo": "nix-utils",
+        "rev": "5b2085312a7e0cd39204e96fbca8b8c7812bd896",
+        "type": "github"
+      },
+      "original": {
+        "owner": "dwayne",
+        "repo": "nix-utils",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1788549839,
@@ -44,22 +60,6 @@
         "owner": "NixOS",
         "repo": "nixpkgs",
         "rev": "17de0b976395537756f30a3e78f2f06e5cec89ed",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixpkgs-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_2": {
-      "locked": {
-        "lastModified": 1796739320,
-        "narHash": "sha256-rBwpUr767wnbGsb/7X+EfDzkbY//HPduw1gSK2M5jGI=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
         "type": "github"
       },
       "original": {
@@ -89,7 +89,11 @@
     "root": {
       "inputs": {
         "elm2nix": "elm2nix",
-        "nixpkgs": "nixpkgs_2",
+        "nix-utils-src": "nix-utils-src",
+        "nixpkgs": [
+          "elm2nix",
+          "nixpkgs"
+        ],
         "parser": "parser"
       }
     },
